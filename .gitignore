@@ -1,0 +1,3 @@
+*.bkp
+*.mypy_cache
+/venv
