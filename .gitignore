@@ -1,3 +1,5 @@
 *.bkp
 *.mypy_cache
 /venv
+*.dtmp
+*.DS_Store
