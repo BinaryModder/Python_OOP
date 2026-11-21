@@ -50,7 +50,7 @@ class Boat:
         print(f"Тип: {self.get_type()}")
 
 
-class Menu_Boat:
+class MenuBoat:
     def __init__(self, boats: list[Boat]) -> None:
         self.__boats = boats
         self.__cur_boat = boats[0]
@@ -133,7 +133,7 @@ class Main:
         first_boat.decrease_displacement(100)
         first_boat.show_info()
 
-        menu = Menu_Boat([first_boat, second_boat])
+        menu = MenuBoat([first_boat, second_boat])
         menu.start()
 
 
